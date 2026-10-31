@@ -81,6 +81,46 @@
       "rrule": null,
       "location": "",
       "description": "短call 1.5→1.0-1.2；领口[2300,~3000]；A2/B深尾复议（若FOMC后走弱优先重评A2）"
+    },
+    {
+      "uid": "btc-opt-1104",
+      "summary": "期权复查 · 美中期选举落地",
+      "date": "2026-11-04",
+      "time": "09:00",
+      "durationMin": 30,
+      "rrule": null,
+      "location": "",
+      "description": "事件落地后看 IV 脉冲；IV 抬升 = 主动处置窗口（卖在 IV 高）。价格已破 78k 时保险在兑付，不动。"
+    },
+    {
+      "uid": "btc-opt-1130",
+      "summary": "期权复查 · 横盘去留决断",
+      "date": "2026-11-30",
+      "time": "09:00",
+      "durationMin": 30,
+      "rrule": null,
+      "location": "",
+      "description": "价格轨与事件轨都未触发时，主动决断去留：theta 持续磨损，横盘是最差路径。处置前过 binance-options-guard。"
+    },
+    {
+      "uid": "btc-opt-1210",
+      "summary": "期权复查 · FOMC 落地",
+      "date": "2026-12-10",
+      "time": "09:00",
+      "durationMin": 30,
+      "rrule": null,
+      "location": "",
+      "description": "12/9 FOMC 落地后复查。IV 脉冲 = 处置窗口；剩余 15 天到期。"
+    },
+    {
+      "uid": "btc-opt-1218",
+      "summary": "期权硬截止 · 到期周前了断",
+      "date": "2026-12-18",
+      "time": "09:00",
+      "durationMin": 30,
+      "rrule": null,
+      "location": "",
+      "description": "最后了断日，不留到期周：圣诞流动性薄 + 到期只结算内在价值，时间价值归零。任何处置先过 binance-options-guard。"
     }
   ]
 }
