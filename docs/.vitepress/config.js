@@ -278,6 +278,7 @@ export default defineConfig({
           items: [
             { text: '锚定效应', link: '/cognition/anchoring-effect' },
             { text: '代表性启发', link: '/cognition/representativeness-heuristic' },
+            { text: '贝叶斯更新', link: '/cognition/bayesian-updating' },
             { text: '前景理论', link: '/cognition/prospect-theory' },
             { text: '沉没成本谬误', link: '/cognition/sunk-cost-fallacy' },
             { text: '禁果效应', link: '/cognition/forbidden-fruit-effect' },
