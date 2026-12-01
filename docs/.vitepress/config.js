@@ -32,8 +32,9 @@ export default defineConfig({
       { text: '认知提升', link: '/cognition/index' },
       {
         text: '更多',
-        activeMatch: '^/(reference|speaking|radio|research|trading)/',
+        activeMatch: '^/(reference|speaking|radio|research|trading|weekly)/',
         items: [
+          { text: '本周更新', link: '/weekly/' },
           { text: '量化工具箱', link: '/trading/' },
           { text: '专题研读', link: '/research/' },
           { text: '工具参考', link: '/reference/ramda' },
@@ -336,6 +337,17 @@ export default defineConfig({
             { text: '视频 1：成人 21 天英语路线', link: '/research/brain-xueba-videos/video1-21day-method' },
             { text: '视频 2：Mikel Telleria AI 学习法', link: '/research/brain-xueba-videos/video2-mikel-ai-method' },
             { text: '视频 2 逐段整理', link: '/research/brain-xueba-videos/video2-transcript-notes' },
+          ],
+        },
+      ],
+
+      // 本周更新
+      '/weekly/': [
+        {
+          text: '本周更新',
+          items: [
+            { text: '栏目说明', link: '/weekly/index' },
+            { text: '第 1 期 · 2026-12-01', link: '/weekly/2026-12-01' },
           ],
         },
       ],
