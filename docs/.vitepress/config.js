@@ -32,8 +32,9 @@ export default defineConfig({
       { text: '认知提升', link: '/cognition/index' },
       {
         text: '更多',
-        activeMatch: '^/(reference|speaking|radio)/',
+        activeMatch: '^/(reference|speaking|radio|research)/',
         items: [
+          { text: '专题研读', link: '/research/' },
           { text: '工具参考', link: '/reference/ramda' },
           { text: '说话', link: '/speaking/index' },
           { text: '无线电学习', link: '/radio/index' },
@@ -306,6 +307,27 @@ export default defineConfig({
             { text: 'Skill-MAS：可进化的编排技能', link: '/papers/skill-mas-meta-skill' },
             { text: 'PolyWorkBench：多语言长程 Agent 战场', link: '/papers/polyworkbench-multilingual-agent-benchmark' },
             { text: 'Good Vibrations：Vibe Coding 高手思维四件套', link: '/papers/good-vibrations-vibe-coding-expert-thinking' },
+          ],
+        },
+      ],
+
+      // 专题研读
+      '/research/': [
+        {
+          text: '专题研读',
+          items: [
+            { text: '栏目说明', link: '/research/index' },
+            { text: 'Edge AI 2026：从 TinyML 到 TinyLM', link: '/research/edge-ai-2026-tinyml-to-tiny-lm' },
+            { text: 'Convex 多端同步可行性', link: '/research/convex-backend-feasibility' },
+          ],
+        },
+        {
+          text: '视频研读 · brain 學霸',
+          items: [
+            { text: '可行性方案', link: '/research/brain-xueba-videos/feasibility-plan' },
+            { text: '视频 1：成人 21 天英语路线', link: '/research/brain-xueba-videos/video1-21day-method' },
+            { text: '视频 2：Mikel Telleria AI 学习法', link: '/research/brain-xueba-videos/video2-mikel-ai-method' },
+            { text: '视频 2 逐段整理', link: '/research/brain-xueba-videos/video2-transcript-notes' },
           ],
         },
       ],

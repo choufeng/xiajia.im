@@ -11,8 +11,12 @@ features:
     link: /reading/
   - icon: 🤖
     title: AI 探索
-    details: 大模型、Prompt 工程、Agent、RAG — 从理论到实践的系统记录
+    details: Harness Engineering × Loop Engineering 两大系列 35 篇 — Agent 工程化从理论到落地
     link: /ai/
+  - icon: 📻
+    title: 无线电学习
+    details: 业余无线电 A 类操作证 683 题精解，逐题讲透，每系列配语音解读
+    link: /radio/
   - icon: 📖
     title: 学习英语
     details: 面向开发者的英文单词、场景对话与每日练习，边学边记
@@ -29,6 +33,10 @@ features:
     title: 论文研读
     details: Vibe Coding、多语言 Agent、长程任务 — AI 前沿论文精读笔记
     link: /papers/
+  - icon: 🔬
+    title: 专题研读
+    details: Edge AI 2026 全景框架、长视频转录笔记、Convex 选型分析 — 一个问题一份结论
+    link: /research/
   - icon: 🎤
     title: 说话练习
     details: 每天开口一次，记下一段练习与背后的思考，边练边想
