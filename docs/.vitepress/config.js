@@ -32,8 +32,9 @@ export default defineConfig({
       { text: '认知提升', link: '/cognition/index' },
       {
         text: '更多',
-        activeMatch: '^/(reference|speaking|radio|research)/',
+        activeMatch: '^/(reference|speaking|radio|research|trading)/',
         items: [
+          { text: '量化工具箱', link: '/trading/' },
           { text: '专题研读', link: '/research/' },
           { text: '工具参考', link: '/reference/ramda' },
           { text: '说话', link: '/speaking/index' },
@@ -335,6 +336,20 @@ export default defineConfig({
             { text: '视频 1：成人 21 天英语路线', link: '/research/brain-xueba-videos/video1-21day-method' },
             { text: '视频 2：Mikel Telleria AI 学习法', link: '/research/brain-xueba-videos/video2-mikel-ai-method' },
             { text: '视频 2 逐段整理', link: '/research/brain-xueba-videos/video2-transcript-notes' },
+          ],
+        },
+      ],
+
+      // 量化工具箱
+      '/trading/': [
+        {
+          text: '量化工具箱',
+          items: [
+            { text: '总览：工程师的交易工具箱', link: '/trading/index' },
+            { text: '1. 周期择时四件套', link: '/trading/cycle-timing' },
+            { text: '2. 趋势跟踪三件套', link: '/trading/trend-following' },
+            { text: '3. 期权月度手册', link: '/trading/options-playbook' },
+            { text: '4. BTC+ETH 配对调仓', link: '/trading/pair-strategy' },
           ],
         },
       ],

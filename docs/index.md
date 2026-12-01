@@ -41,6 +41,10 @@ features:
     title: 说话练习
     details: 每天开口一次，记下一段练习与背后的思考，边练边想
     link: /speaking/
+  - icon: 📈
+    title: 量化工具箱
+    details: 周期择时、趋势跟踪、期权手册、配对调仓 — 把投资心法翻译成代码，不晒收益只讲方法
+    link: /trading/
   - icon: 🛠️
     title: 工具参考
     details: TypeORM、Cypress、Date-fns、Ramda 等实用工具库速查与总结

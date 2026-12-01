@@ -21,6 +21,7 @@
 | [学习英语](/english/) | 面向开发者的英文单词、场景对话与每日练习 |
 | [读书笔记](/reading/index) | 心智、习惯、财富、沟通、期权，《论语》《毛选》《道德经》精读 |
 | [认知提升](/cognition/index) | 逻辑谬误、认知偏差、思维模型 |
+| [量化工具箱](/trading/index) | 周期择时、趋势跟踪、期权手册、配对调仓 — 投资心法的代码化 |
 | [说话练习](/speaking/index) | 十天开口路线，边练边想 |
 | [无线电学习](/radio/index) | 业余无线电 A 类操作证 683 题精解，逐题配语音 |
 | [工具参考](/reference/ramda) | Ramda、Date-fns、TypeORM、Cypress 等工具库和开发技巧 |
