@@ -422,6 +422,12 @@ export default defineConfig({
             { text: '5. SDK 集成与包分享', link: '/pi-tutorials/05-sdk-packages' },
           ],
         },
+        {
+          text: '生态实战',
+          items: [
+            { text: '6. 扩展生态：20 个包补齐「五个无」', link: '/pi-tutorials/06-extensions-ecosystem' },
+          ],
+        },
       ],
 
       // 工具参考

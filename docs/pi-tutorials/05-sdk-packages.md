@@ -13,7 +13,7 @@ PI 的 SDK 允许你将 AI 编程能力 **嵌入到你自己的应用中**，无
 ### 安装
 
 ```bash
-npm install @mariozechner/pi-coding-agent
+npm install @earendil-works/pi-coding-agent
 ```
 
 SDK 包含在主包中，无需额外安装。
@@ -28,7 +28,7 @@ import {
   createAgentSession,
   ModelRegistry,
   SessionManager,
-} from "@mariozechner/pi-coding-agent";
+} from "@earendil-works/pi-coding-agent";
 
 // 设置认证和模型
 const authStorage = AuthStorage.create();
@@ -94,7 +94,7 @@ interface AgentSession {
 
 ```typescript
 import { getModel } from "@mariozechner/pi-ai";
-import { AuthStorage, ModelRegistry } from "@mariozechner/pi-coding-agent";
+import { AuthStorage, ModelRegistry } from "@earendil-works/pi-coding-agent";
 
 const authStorage = AuthStorage.create();
 const modelRegistry = ModelRegistry.create(authStorage);
@@ -121,7 +121,7 @@ const { session } = await createAgentSession({
 
 ```typescript
 import { Type } from "@sinclair/typebox";
-import { createAgentSession, defineTool } from "@mariozechner/pi-coding-agent";
+import { createAgentSession, defineTool } from "@earendil-works/pi-coding-agent";
 
 // 定义自定义工具
 const statusTool = defineTool({
@@ -150,7 +150,7 @@ import {
   createAgentSession,
   codingTools,   // read, bash, edit, write（默认）
   readOnlyTools, // read, grep, find, ls（只读）
-} from "@mariozechner/pi-coding-agent";
+} from "@earendil-works/pi-coding-agent";
 
 // 使用完整工具集
 const { session } = await createAgentSession({
@@ -166,7 +166,7 @@ const { session } = await createAgentSession({
 **注意**：如果指定了自定义 `cwd`，需要使用工厂函数：
 
 ```typescript
-import { createCodingTools } from "@mariozechner/pi-coding-agent";
+import { createCodingTools } from "@earendil-works/pi-coding-agent";
 
 const cwd = "/path/to/project";
 const { session } = await createAgentSession({
@@ -180,7 +180,7 @@ const { session } = await createAgentSession({
 ### 7. 加载扩展
 
 ```typescript
-import { createAgentSession, DefaultResourceLoader } from "@mariozechner/pi-coding-agent";
+import { createAgentSession, DefaultResourceLoader } from "@earendil-works/pi-coding-agent";
 
 const loader = new DefaultResourceLoader({
   additionalExtensionPaths: ["/path/to/my-extension.ts"],
@@ -239,7 +239,7 @@ session.subscribe((event) => {
 ### 9. 会话管理
 
 ```typescript
-import { SessionManager } from "@mariozechner/pi-coding-agent";
+import { SessionManager } from "@earendil-works/pi-coding-agent";
 
 // 内存会话（不持久化）
 SessionManager.inMemory()
@@ -263,7 +263,7 @@ await SessionManager.listAll(process.cwd())  // 全部
 ### 10. 设置管理
 
 ```typescript
-import { SettingsManager } from "@mariozechner/pi-coding-agent";
+import { SettingsManager } from "@earendil-works/pi-coding-agent";
 
 // 从文件加载（全局 + 项目合并）
 const settingsManager = SettingsManager.create();
@@ -291,7 +291,7 @@ SDK 提供了三种构建自定义界面的方式：
 #### InteractiveMode（完整 TUI）
 
 ```typescript
-import { InteractiveMode } from "@mariozechner/pi-coding-agent";
+import { InteractiveMode } from "@earendil-works/pi-coding-agent";
 
 const mode = new InteractiveMode(runtime, {
   initialMessage: "你好",
@@ -304,7 +304,7 @@ await mode.run();
 #### Print Mode（单次输出）
 
 ```typescript
-import { runPrintMode } from "@mariozechner/pi-coding-agent";
+import { runPrintMode } from "@earendil-works/pi-coding-agent";
 
 await runPrintMode(runtime, {
   mode: "text",
@@ -317,7 +317,7 @@ await runPrintMode(runtime, {
 #### RPC Mode（JSON-RPC 进程集成）
 
 ```typescript
-import { runRpcMode } from "@mariozechner/pi-coding-agent";
+import { runRpcMode } from "@earendil-works/pi-coding-agent";
 
 await runRpcMode(runtime);
 ```
@@ -431,7 +431,7 @@ pi config            # 启用/禁用包资源
     "chalk": "^5.0.0"
   },
   "peerDependencies": {
-    "@mariozechner/pi-coding-agent": "*"
+    "@earendil-works/pi-coding-agent": "*"
   }
 }
 ```
@@ -552,9 +552,9 @@ my-project/
 
 ## 更多资源
 
-- 📖 官方文档：`/opt/homebrew/lib/node_modules/@mariozechner/pi-coding-agent/docs/`
+- 📖 官方文档：`/opt/homebrew/lib/node_modules/@earendil-works/pi-coding-agent/docs/`
 - 💬 Discord 社区：https://discord.com/invite/3cU7Bz4UPx
 - 📦 包搜索：https://www.npmjs.com/search?q=keywords%3Api-package
-- 🎮 示例扩展：`/opt/homebrew/lib/node_modules/@mariozechner/pi-coding-agent/examples/extensions/`
+- 🎮 示例扩展：`/opt/homebrew/lib/node_modules/@earendil-works/pi-coding-agent/examples/extensions/`
 
 **记住 PI 的核心哲学：让 PI 适应你的工作流，而不是反过来。**

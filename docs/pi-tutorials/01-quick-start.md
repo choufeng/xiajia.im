@@ -7,7 +7,7 @@
 ## 1. 安装
 
 ```bash
-npm install -g @mariozechner/pi-coding-agent
+npm install -g @earendil-works/pi-coding-agent
 ```
 
 安装完成后，终端中输入 `pi` 即可启动。
