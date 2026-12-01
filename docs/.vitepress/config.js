@@ -592,6 +592,7 @@ export default defineConfig({
             { text: 'CI/CD Pipeline Setup', link: '/english/ci-cd-pipeline-setup' },
             { text: 'Frontend Caching Strategy', link: '/english/frontend-caching-strategy' },
             { text: 'Production Rollback', link: '/english/production-rollback' },
+            { text: 'Troubleshooting a Failed Deployment', link: '/english/troubleshooting-failed-deployment' },
             { text: 'Concurrency and Performance', link: '/english/concurrency-and-performance' },
             { text: 'Migration and Deprecation', link: '/english/migration-and-deprecation' },
           ],

@@ -160,9 +160,9 @@
     },
     {
       "word": "deployment",
-      "used": false,
-      "usedDate": null,
-      "scene": null
+      "used": true,
+      "usedDate": "2026-12-01",
+      "scene": "troubleshooting-failed-deployment"
     },
     {
       "word": "provision",
@@ -436,9 +436,9 @@
     },
     {
       "word": "thread",
-      "used": false,
-      "usedDate": null,
-      "scene": null
+      "used": true,
+      "usedDate": "2026-12-01",
+      "scene": "troubleshooting-failed-deployment"
     },
     {
       "word": "worker",
@@ -532,9 +532,9 @@
     },
     {
       "word": "sourcemap",
-      "used": false,
-      "usedDate": null,
-      "scene": null
+      "used": true,
+      "usedDate": "2026-12-01",
+      "scene": "troubleshooting-failed-deployment"
     },
     {
       "word": "scaffold",
@@ -556,9 +556,9 @@
     },
     {
       "word": "lint",
-      "used": false,
-      "usedDate": null,
-      "scene": null
+      "used": true,
+      "usedDate": "2026-12-01",
+      "scene": "troubleshooting-failed-deployment"
     },
     {
       "word": "formatter",
@@ -592,9 +592,9 @@
     },
     {
       "word": "assertion",
-      "used": false,
-      "usedDate": null,
-      "scene": null
+      "used": true,
+      "usedDate": "2026-12-01",
+      "scene": "troubleshooting-failed-deployment"
     },
     {
       "word": "regression",
