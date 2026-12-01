@@ -115,6 +115,13 @@ export default defineConfig({
             { text: '25. 团队引入路线图', link: '/ai/loop-engineering-team-adoption' },
           ],
         },
+        {
+          text: 'Loop Engineering 实战复盘',
+          collapsed: true,
+          items: [
+            { text: '1. 7 个月 36 亿 token 数据画像', link: '/ai/loop-engineering-practice-token-audit' },
+          ],
+        },
       ],
 
       // 读书笔记
