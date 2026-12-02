@@ -204,6 +204,12 @@ pi-session-audit 的判定标准：coordinator 跑超 100 turns、prompt 从 ~15
 第 23 篇说「early exit 是头号武器，90% 的 tick 应在第 2 步就结束」。实战说得更狠：**先问这个 loop 需不需要 LLM，再谈 early exit**。心跳、监控、巡检类任务 95% 的时间是在做确定性判断——那是 shell 的活。LLM 只配在「异常了，帮我分析一下」时出场。
 :::
 
+:::details 更新 · 2026-12-02
+这个心跳已停用。替代方案：cron 每 15 分钟跑一个 20 行 bash——同样三条命令，awk 解析，正常静默，超阈值才发桌面通知，零 token。
+
+顺带发现一个更尴尬的事：这个心跳从 12 月 1 日起其实一直在**静默失败**——worker 写死了 `~/.bun/bin/pi`，而 pi 已经搬到 `~/.pi/agent/bin/pi`。daemon 每 15 分钟准时触发，每次 15ms 退出码 1，没有告警。[第 9 篇韧性与评估](./loop-engineering-resilience-eval)说 loop 要「不死、不坏、可证」——这个 loop 不死、坏了、没人证。
+:::
+
 ---
 
 ## 五、子代理：从 1128 到 0

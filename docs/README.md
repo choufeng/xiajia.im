@@ -1,6 +1,6 @@
 # XiaJia.IM
 
-> Code, Music, Life
+> Code, Investing, Life
 
 个人的学习收集与创作笔记。如果对你也有益处，就是功德。
 

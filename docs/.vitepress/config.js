@@ -2,7 +2,7 @@ import { defineConfig } from 'vitepress'
 
 export default defineConfig({
   title: 'XiaJia.IM',
-  description: 'Code, Music, Life',
+  description: 'Code, Investing, Life',
   ignoreDeadLinks: true,
   base: '/',
 

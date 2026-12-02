@@ -1,7 +1,7 @@
 {
   "name": "xiajia.im",
   "version": "2.0.0",
-  "description": "Code, Music, Life - Personal Blog",
+  "description": "Code, Investing, Life - Personal Blog",
   "type": "module",
   "scripts": {
     "dev": "vitepress dev docs",

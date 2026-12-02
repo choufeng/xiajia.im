@@ -2,7 +2,11 @@
 
 ## Hello You
 
-本站主要记录一些个人的学习、收集与创作。目标集中在 **Code**、**Music**、**Life**。如果对你也有益处，就是功德。
+本站主要记录一些个人的学习、收集与创作。目标集中在 **Code**、**Investing**、**Life**。如果对你也有益处，就是功德。
+
+- **Code** — [编程笔记](/coding/react) · [AI / Agent 工程](/ai/index) · [PI 教程](/pi-tutorials/index)
+- **Investing** — [量化工具箱](/trading/index) · [投资经典与期权](/reading/index#📈-投资经典-6-本)
+- **Life** — [读书笔记](/reading/index) · [认知提升](/cognition/index) · [英语](/english/) · [无线电](/radio/index)
 
 ## 作者
 

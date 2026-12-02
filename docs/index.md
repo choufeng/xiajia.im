@@ -2,7 +2,7 @@
 layout: home
 hero:
   name: "XiaJia.IM"
-  text: "Code, Music, Life"
+  text: "Code, Investing, Life"
   tagline: 个人的学习收集与创作笔记
 features:
   - icon: 📚
